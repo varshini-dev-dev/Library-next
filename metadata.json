@@ -1,0 +1,8 @@
+{
+  "name": "Athenaeum",
+  "description": "Library Management System featuring a 3D interactive shelf explorer, searchable book catalogue, member directory, and atomic issue/return circulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
